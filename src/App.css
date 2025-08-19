@@ -1,1 +1,42 @@
 @import "tailwindcss";
+
+
+@theme {
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-offwhite-cold: var(--offwhite-cold);
+  --color-offwhite-worm: var(--offwhite-worm);
+  --color-black: var(--black)
+
+}
+
+@theme {
+  --font-sans: 'Poppins', sans-serif; /* Custom font */
+  --font-inter: 'Inter', sans-serif; /* Custom font */
+
+  --tw-font-family-sans: var(--font-sans);
+}
+
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222 47% 11%;
+
+    --card: 0 0% 100%;
+
+    --primary: #E73201;
+    --primary-hover: #ad3210;
+    --offwhite-cold: #F3F3F4;
+    --offwhite-worm: #FFEBE6;
+    --black: #2E2923;
+  }
+  
+  html {
+    @apply scroll-smooth;
+  }
+}
+
+@utility hero-gradient {
+  background: linear-gradient(261.87deg, rgba(0, 0, 0, 0) 18.64%, #000000 71.79%);
+}
